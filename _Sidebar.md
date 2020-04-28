@@ -1,2 +1,2 @@
 ## Contenido
-* [Inicio](https://github.com/Thex7/TNT-Tag/wiki/Inicio)
+* [**Inicio**](https://github.com/Thex7/TNT-Tag/wiki/Inicio)
