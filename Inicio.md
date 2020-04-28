@@ -8,5 +8,8 @@ Link del plugin: [TNT-Tag](https://www.spigotmc.org/resources/tnttag-multiarena-
 ### Soporte
 El soporte lo proveo yo (Thex7) y varia dependiendo de la forma en la que usted consiguió el plugin.
 
+
+***
+
 ### Errores
 Los errores(bugs) si no encuentra forma de contactarme, puede informar los errores [AQUI](https://github.com/Thex7/TNT-Tag/issues)
