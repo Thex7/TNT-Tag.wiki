@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/puM9f2c.png)
 
-Bienvenido a la wiki de TNT-Tag, esta es la documentación oficial, debido a que mi ingles no es muy bueno, dejare la documentación en español hasta que sea capaz de traducirla.
+Bienvenido a la wiki de TNT-Tag, esta es la documentación oficial, debido a que mi ingles no es muy bueno, dejare la documentación en español hasta que sea capaz de hacer una traducción decente.
 
 Link del plugin: [TNT-Tag](https://www.spigotmc.org/resources/tnttag-multiarena-custom-scoreboard-multilanguage-economy-statistics-developer-api.77413/)
 
