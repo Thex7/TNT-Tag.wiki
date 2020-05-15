@@ -15,3 +15,4 @@ TNT-Tag tiene soporte a economía, usted puede elegir entre Vault y PlayerPoints
 * ## Instalación de Vault
 1. Necesitara una copia de Vault, puede conseguirla [AQUI](https://www.spigotmc.org/resources/vault.34315/)
 2. Necesitara un plugin que maneje la economía, si tiene un plugin personalizado puede usarlo; si no tiene entonces utilice cualquiera de los que les dejo a continuación.
+1. 1. dsad
