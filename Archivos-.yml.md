@@ -37,15 +37,15 @@ En el directorio /plugins/TntTag, encontrara un archivo llamado `lang.yml` en el
 * `tagged_me: '&7<prefix><player> &cTagged you!'`
 * `teleport_to: '&7Teleport to <player>'`
 * `award_message:`
-* `- "\xa7a\xa7l------------------------------------------"`
-* `- TNT TAG`
-* `- ''`
-* `- "\xa7e1st Place\xa78 - <winner>"`
-* `- "\xa762nd Place\xa78 - <second>"`
-* `- "\xa7c3rd Place\xa78 - <three>"`
-* `- ''`
-* `- "\xa7a\xa7l------------------------------------------"`
-* `- ''`
+* * `- "\xa7a\xa7l------------------------------------------"`
+* * `- TNT TAG`
+* * `- ''`
+* * `- "\xa7e1st Place\xa78 - <winner>"`
+* * `- "\xa762nd Place\xa78 - <second>"`
+* * `- "\xa7c3rd Place\xa78 - <three>"`
+* * `- ''`
+* * `- "\xa7a\xa7l------------------------------------------"`
+* * `- ''`
 * `speed_x1: '&aSpeed x1'`
 * `speed_x2: '&aSpeed x2'`
 * `speed_x3: '&aSpeed x3'`
