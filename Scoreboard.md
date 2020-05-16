@@ -42,3 +42,49 @@ En el directorio /plugins/TntTag/scoreboard, encontrara varios archivos yaml los
 * `- '&fServer: &a<server>'`
 * `- ''`
 * `- '&ewww.example.net'`
+
+***
+## Crear una scoreboard nueva.
+Usted puede crear su propia scoreboard, para hacer esto solo necesita seguir la estructura anterior y cambiar algunos valores, también puede agregar o quitar lineas, tenga en cuenta que la longitud máxima es de 32 caracteres (colores y espacios incluidos), lo mas fácil es hacer una copia de cualquier archivo de scoreboard, aquí haremos una copia de `default-scoreboard.yml`, también necesitara renombrar el archivo yaml, para mantener un orden recomendamos seguir la nomenclatura `<name>-scoreboard`, ejemplo: `custom-scoreboard`.
+
+* `name: custom` 
+* `display_name: '&fMyCustomBoard'`
+* `title: '&a&lTNT TAG'`
+* `main_lobby:`
+* `- ''`
+* `- '&aPlayer: &a<player>'`
+* `- ''`
+* `- '&aWins: &f<wins>'`
+* `- '&aLosses: &f<losses>'`
+* `- '&aPlayed: &f<played>'`
+* `- '&aMoney: &f<money>'`
+* `- ''`
+* `- '&awww.example.net'`
+* `game_lobby:`
+* `- ''`
+* `- '&fMap: &a<map>'`
+* `- '&fPlayers: &a<aliveplayers>/<maxplayers>'`
+* `- ''`
+* `- '&f<state>'`
+* `- '&fServer: &a<server>'`
+* `- ''`
+* `- '&ewww.example.net'`
+* `game_ingame:` Scoreboard en la arena del juego
+* `- ''`
+* `- '&f<nextevent>:'`
+* `- ' &a<time>'`
+* `- ' '`
+* `- '&fPlayers: &a <aliveplayers>'`
+* `- ''`
+* `- '&fMap: &a<map>'`
+* `- '&fServer: &a<server>'`
+* `- ''`
+* `- '&ewww.example.net'`
+* `game_finish:` Scorebord al finalizar el juego
+* `- ''`
+* `- 'Map: &a<map>'`
+* `- ''`
+* `- <state>`
+* `- '&fServer: &a<server>'`
+* `- ''`
+* `- '&ewww.example.net'`
