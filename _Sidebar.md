@@ -10,4 +10,4 @@
 ### Características
 * [**Características**](https://github.com/Thex7/TNT-Tag/wiki/Caracteristicas)
 ### Desarrolladores
-* [**API**](https://github.com/Thex7/TNT-Tag/wiki/Permisos)
+* [**API**](https://github.com/Thex7/TNT-Tag/wiki/API)
