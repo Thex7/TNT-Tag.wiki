@@ -7,6 +7,8 @@
 * [**Items**](https://github.com/Thex7/TNT-Tag/wiki/Items)
 * [**GUI**](https://github.com/Thex7/TNT-Tag/wiki/GUI)
 
+***
+
 ### Características
 
 ### Desarrolladores
