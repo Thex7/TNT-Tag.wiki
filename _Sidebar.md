@@ -1,4 +1,4 @@
-# Contenido
+## Contenido
 * [**Inicio**](https://github.com/Thex7/TNT-Tag/wiki/Inicio)
 ### Configuración
 * [**Juego**](https://github.com/Thex7/TNT-Tag/wiki/En-el-juego)
