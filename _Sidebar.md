@@ -8,6 +8,6 @@
 * [**GUI**](https://github.com/Thex7/TNT-Tag/wiki/GUI)
 * [**Permisos**](https://github.com/Thex7/TNT-Tag/wiki/Permisos)
 ### Características
-* [**MultipleScoreboad**](https://github.com/Thex7/TNT-Tag/wiki/Permisos)
+* [**Características**](https://github.com/Thex7/TNT-Tag/wiki/Caracteristicas)
 ### Desarrolladores
 * [**API**](https://github.com/Thex7/TNT-Tag/wiki/Permisos)
