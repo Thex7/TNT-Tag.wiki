@@ -12,3 +12,6 @@ Soporte a estadisticas, victorias, derrotas y partidas jugadas.
 
 ## Personalizable
 Integra el juego con tu servidor, personaliza mensajes, items, inventarios, scoreboards, chat, tiempos de espera, etc.
+
+## API para Desarrolladores
+Si lo anterior no fue suficiente, no te preocupes, cuentas con una **API para desarrolladores** la cual te permitirá personalizar aun mas el juego.
